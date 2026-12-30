@@ -1,0 +1,115 @@
+import { StyleSheet } from "react-native";
+import { colors } from "./acareStyles";
+
+export const modul4Styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.background },
+  scroll: { padding: 18, paddingBottom: 32, gap: 18 },
+  header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 12 },
+  headerLeft: { flex: 1, gap: 4 },
+  eyebrow: { color: colors.blueDark, fontSize: 10, fontWeight: "800", letterSpacing: 1 },
+  title: { color: colors.navy, fontSize: 22, fontWeight: "800" },
+  subtitle: { color: colors.muted, fontSize: 12, lineHeight: 18 },
+  signOutButton: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 9
+  },
+  signOutText: { color: colors.navy, fontSize: 12, fontWeight: "700" },
+  warning: {
+    backgroundColor: colors.paleOrange,
+    borderWidth: 1,
+    borderColor: "#F0C98A",
+    borderRadius: 12,
+    padding: 12,
+    flexDirection: "row",
+    gap: 8,
+    alignItems: "flex-start"
+  },
+  warningText: { color: colors.orange, fontSize: 11, lineHeight: 16, flex: 1 },
+  card: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 18,
+    padding: 16,
+    gap: 12
+  },
+  cardTitle: { color: colors.navy, fontSize: 16, fontWeight: "800" },
+  field: { gap: 6 },
+  label: { color: colors.text, fontSize: 12, fontWeight: "700" },
+  input: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 13,
+    paddingVertical: 11,
+    color: colors.text,
+    fontSize: 13
+  },
+  chipRow: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
+  chip: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 11,
+    paddingVertical: 8
+  },
+  chipSelected: { backgroundColor: colors.paleBlue, borderColor: colors.blue },
+  chipText: { color: colors.muted, fontSize: 11, fontWeight: "700" },
+  chipTextSelected: { color: colors.blueDark },
+  primaryButton: {
+    backgroundColor: colors.blue,
+    borderRadius: 13,
+    paddingVertical: 13,
+    alignItems: "center",
+    justifyContent: "center",
+    flexDirection: "row",
+    gap: 8
+  },
+  primaryButtonText: { color: colors.white, fontSize: 13, fontWeight: "800" },
+  buttonDisabled: { opacity: 0.6 },
+  switchButton: { alignItems: "center", paddingVertical: 8 },
+  switchText: { color: colors.blueDark, fontSize: 12, fontWeight: "700" },
+  listTitle: { color: colors.navy, fontSize: 15, fontWeight: "800" },
+  listMeta: { color: colors.muted, fontSize: 11, marginTop: 2 },
+  orderCard: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 16,
+    padding: 14,
+    gap: 8
+  },
+  orderTop: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 8 },
+  orderName: { color: colors.navy, fontSize: 14, fontWeight: "800", flex: 1 },
+  statusPill: { borderRadius: 20, paddingHorizontal: 10, paddingVertical: 5 },
+  statusPending: { backgroundColor: colors.paleOrange },
+  statusCompleted: { backgroundColor: colors.paleGreen },
+  statusTextPending: { color: colors.orange, fontSize: 10, fontWeight: "800" },
+  statusTextCompleted: { color: colors.green, fontSize: 10, fontWeight: "800" },
+  orderRow: { flexDirection: "row", justifyContent: "space-between", gap: 10 },
+  orderLabel: { color: colors.muted, fontSize: 11 },
+  orderValue: { color: colors.text, fontSize: 11, fontWeight: "700", flexShrink: 1, textAlign: "right" },
+  orderActions: { flexDirection: "row", gap: 8, marginTop: 2 },
+  actionButton: {
+    flex: 1,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 11,
+    paddingVertical: 9,
+    alignItems: "center"
+  },
+  actionDanger: { borderColor: "#F0C4C0" },
+  actionText: { color: colors.blueDark, fontSize: 11, fontWeight: "700" },
+  actionTextDanger: { color: colors.red, fontSize: 11, fontWeight: "700" },
+  loadingBox: { alignItems: "center", paddingVertical: 28, gap: 8 },
+  loadingText: { color: colors.muted, fontSize: 11 },
+  emptyCard: { alignItems: "center", paddingVertical: 26, gap: 6 },
+  emptyTitle: { color: colors.navy, fontSize: 13, fontWeight: "800" },
+  emptyText: { color: colors.muted, fontSize: 11, textAlign: "center", lineHeight: 16 }
+});

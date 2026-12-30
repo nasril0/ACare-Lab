@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "ACare",
+    "slug": "acare-demo",
+    "scheme": "acare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ACare menggunakan lokasi untuk mengisi alamat servis."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "ACare menggunakan kamera untuk memfoto kondisi AC."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "ACare menggunakan kontak untuk menyimpan data teknisi."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "20120e3a-735d-41b4-a6c9-2298ab299ca3"
+      }
+    },
+    "owner": "nsrilh"
+  }
+}
